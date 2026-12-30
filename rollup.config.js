@@ -14,7 +14,7 @@ export default {
       }
     ],
     plugins: [
-      typescript({ objectHashIgnoreUnknownHack: true })
+      typescript({ include: ['*.ts', '*.tsx', '**/*.ts', '**/*.tsx'] })
     ],
     external: ['react', 'react-dom']
   }
